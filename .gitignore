@@ -1,0 +1,31 @@
+# Build Artifacts
+
+# Ignore the folder where compiled files go
+build/
+bin/
+obj/
+
+# Ignore specific executable formats
+*.elf
+*.bin
+*.hex
+*.map
+*.o 
+*.d
+
+# IDE and Editor Specific
+
+# VS code 
+.vscode/
+*.code-workspace
+
+# Vim/Emacs
+*~
+*.swp
+
+# OS Generated FIles
+.DS_Store
+Thumbs.db
+
+# Log Files
+*.log
